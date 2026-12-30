@@ -10,6 +10,17 @@
 <li>💬 Ask me about anything related to AI/Python/Javascript/Typescript or Angular/React/Node.js/Nest.js, software development, IT, AI etc.</li>
 </ul>
 
+## 🤖 What I do now
+
+**AI Agent Engineer · Tech Lead @ NgXoft · CEO @ [TazzBazar](https://tazzbazar.com)**
+
+I take a product from idea to production: multi-agent systems, MCP servers, RAG, web, mobile and cloud. Bring me the problem and I will ship it.
+
+- [RealityGate](https://github.com/usmanmanii/realitygate): checks that AI-written code is real (CLI, Claude Code plugin, MCP server, GitHub Action)
+- OneX Studio and LUXEbot AI: multi-agent platforms
+- Index BHS: retrieval-augmented knowledge chatbot
+- [Resume](https://mr-usman-portfolio-ngxoft.vercel.app/assets/MrUsman_Resume.pdf) · [Portfolio](https://mr-usman-portfolio-ngxoft.vercel.app)
+
 # 📫 How to reach me
 
 <p><a href="https://www.linkedin.com/in/muhammad-usman-qurashi"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height=25></a> <a href="https://www.instagram.com/m_usman_qurashi/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" height=25></a> <a href="https://stackoverflow.com/users/10800626/muhammad-usman"><img src="https://img.shields.io/badge/stackoverflow-%2312100E.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white" height=25></a> </p>
